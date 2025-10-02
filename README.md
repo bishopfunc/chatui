@@ -32,7 +32,9 @@ uv sync
 ```
 
 ## aliasの設定
-これを設定しておくとコマンド一発でアプリのディレクトリに移動して起動できるようになる
+- これを設定しておくとコマンド一発でアプリのディレクトリに移動して起動できるようになる
+- `/Users/bishop/chatui`の部分は自分の環境に合わせて変更する
+
 ```bash
 echo 'alias chatui="cd /Users/bishop/chatui && uv run streamlit run app.py"' >> ~/.bash_profile
 source ~/.bash_profile
