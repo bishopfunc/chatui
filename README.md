@@ -1,6 +1,12 @@
+## これはなに
+- Azure OpenAIのAPIを利用して、画像添付できるChatUIをローカルで動かすための手順メモ
+
+## サンプル画像
+![sample](./assets/sample.png)
+
 ## レポジトリをクローン
 ```bash
-git clone -
+git clone git@github.com:bishopfunc/chatui.git
 ```
 
 ## APIキーの設定
